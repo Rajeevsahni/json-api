@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "message": "Hello from GitHub JSON API",
-  "data": [
-    {"id": 1, "name": "Item One"},
-    {"id": 2, "name": "Item Two"}
-  ]
+  "message": "URLs fetched successfully",
+  "data": {
+    "url_one": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMv",
+    "url_two": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMvY2FjdWxhdGVy"
+  }
 }
