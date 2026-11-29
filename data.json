@@ -1,7 +1,8 @@
 {
   "status": "success",
   "data": {
-    "url_one": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMv",
-    "url_two": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMvY2FjdWxhdGVy"
+    "url_main": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMv",
+    "url_clue": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMvY2FjdWxhdGVy",
+    "url_ads": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lL2Fkcy5waHA="
   }
 }
