@@ -1,6 +1,5 @@
 {
   "status": "success",
-  "message": "URLs fetched successfully",
   "data": {
     "url_one": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMv",
     "url_two": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMvY2FjdWxhdGVy"
