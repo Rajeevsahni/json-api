@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "message": "Hello from GitHub JSON API",
+  "data": [
+    {"id": 1, "name": "Item One"},
+    {"id": 2, "name": "Item Two"}
+  ]
+}
