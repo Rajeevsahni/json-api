@@ -1,7 +1,7 @@
 {
   "status": "success",
   "data": {
-    "url_one": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMv",
-    "url_two": "aHR0cHM6Ly9kaGFuaWNsdWUubmV0LyMvY2FjdWxhdGVy"
+    "url_one": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMv",
+    "url_two": "aHR0cHM6Ly9sb2FuLWNhbGN1bGF0b3Iub25saW5lLyMvY2FjdWxhdGVy"
   }
 }
